@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Coffee House — a warm neighborhood café serving freshly roasted coffee, breakfast, desserts and more.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;0,800;1,600&family=Playfair+Display+SC:wght@700&family=Karla:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="Style.css">
+  <title>Coffee website</title>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header" id="siteHeader">
+    <nav class="navbar container" aria-label="Primary">
+      <a href="#home" class="navlogo">
+        <svg class="logo-icon" width="30" height="30" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false">
+          <path d="M3 9h14v5a5 5 0 0 1-5 5H8a5 5 0 0 1-5-5V9Z" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M17 10h1.5a2.5 2.5 0 0 1 0 5H17" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M7 3.5c0 .9-1 .9-1 1.8s1 .9 1 1.8M11 3.5c0 .9-1 .9-1 1.8s1 .9 1 1.8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <span class="logo-text">Coffee<span class="logo-accent">House</span></span>
+      </a>
+
+      <button type="button" class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navMenu" aria-label="Open menu">
+        <svg class="icon-menu" width="26" height="26" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false">
+          <path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+        </svg>
+        <svg class="icon-close" width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false">
+          <path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+        </svg>
+      </button>
+
+      <div class="nav-collapse" id="navMenu">
+        <ul class="nav-menu">
+          <li class="nav-item"><a href="#home" class="navlink" data-nav>Home</a></li>
+          <li class="nav-item"><a href="#about" class="navlink" data-nav>About</a></li>
+          <li class="nav-item"><a href="#menu" class="navlink" data-nav>Menu</a></li>
+          <li class="nav-item"><a href="#testimonials" class="navlink" data-nav>Testimonials</a></li>
+          <li class="nav-item"><a href="#gallery" class="navlink" data-nav>Gallery</a></li>
+          <li class="nav-item"><a href="#contact" class="navlink" data-nav>Contact</a></li>
+        </ul>
+        <a href="#contact" class="btn btn-primary nav-cta">Order Now</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section id="home" class="hero" aria-label="Introduction">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <p class="eyebrow">Small-Batch Roasted Daily</p>
+          <h1 class="hero-title">Your Daily Dose of <span>Comfort &amp; Coffee</span></h1>
+          <p class="hero-text">Step into Coffee House, where every cup is brewed with care, every pastry is baked fresh, and every visit feels like coming home. Good coffee, warm company.</p>
+          <div class="hero-actions">
+            <a href="#menu" class="btn btn-primary">Explore Menu</a>
+            <a href="#contact" class="btn btn-outline">Visit Us</a>
+          </div>
+          <dl class="hero-stats">
+            <div class="stat">
+              <dt>12+</dt>
+              <dd>Years Brewing</dd>
+            </div>
+            <div class="stat">
+              <dt>40+</dt>
+              <dd>Menu Favorites</dd>
+            </div>
+            <div class="stat">
+              <dt>15k+</dt>
+              <dd>Happy Regulars</dd>
+            </div>
+          </dl>
+        </div>
+        <div class="hero-media reveal" aria-hidden="false">
+          <div class="hero-media-glow" aria-hidden="true"></div>
+          <img src="images/coffee-hero-section.png" alt="A splash of coffee pouring into a white cup on a saucer, surrounded by roasted coffee beans" width="760" height="760" fetchpriority="high">
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="about">
+      <div class="container about-grid">
+        <div class="about-media reveal">
+          <img src="images/about-image.jpg" alt="Two friends smiling and chatting over takeaway coffee cups at an outdoor café table" loading="lazy" width="800" height="533">
+          <div class="about-badge">
+            <span class="about-badge-num">2012</span>
+            <span class="about-badge-label">Est.</span>
+          </div>
+        </div>
+        <div class="about-content reveal">
+          <p class="eyebrow">About Us</p>
+          <h2>Brewed With Passion, Served With Heart</h2>
+          <p>Coffee House started as a tiny corner counter with one espresso machine and a big dream: to make this neighborhood's favorite gathering spot. Today we still roast in small batches, source our beans responsibly, and bake everything in-house every morning.</p>
+          <ul class="about-features">
+            <li>
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              100% Organic, Ethically Sourced Beans
+            </li>
+            <li>
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              Freshly Baked Pastries, Every Morning
+            </li>
+            <li>
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              A Cozy, Community-First Space
+            </li>
+          </ul>
+          <a href="#contact" class="btn btn-primary">Get In Touch</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- MENU -->
+    <section id="menu" class="menu">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Our Menu</p>
+          <h2>Crafted For Every Craving</h2>
+          <p class="section-sub">From the first sip to the last bite — pick a category to see what's brewing.</p>
+        </div>
+
+        <div class="menu-tabs" role="tablist" aria-label="Menu categories">
+          <button class="menu-tab is-active" id="tab-hot" role="tab" aria-selected="true" aria-controls="panel-hot" data-tab="hot">Hot Beverages</button>
+          <button class="menu-tab" id="tab-cold" role="tab" aria-selected="false" aria-controls="panel-cold" data-tab="cold" tabindex="-1">Cold Beverages</button>
+          <button class="menu-tab" id="tab-desserts" role="tab" aria-selected="false" aria-controls="panel-desserts" data-tab="desserts" tabindex="-1">Desserts</button>
+          <button class="menu-tab" id="tab-mains" role="tab" aria-selected="false" aria-controls="panel-mains" data-tab="mains" tabindex="-1">Burgers &amp; Fries</button>
+          <button class="menu-tab" id="tab-refresh" role="tab" aria-selected="false" aria-controls="panel-refresh" data-tab="refresh" tabindex="-1">Refreshments</button>
+          <button class="menu-tab" id="tab-combo" role="tab" aria-selected="false" aria-controls="panel-combo" data-tab="combo" tabindex="-1">Special Combos</button>
+        </div>
+
+        <div class="menu-panels">
+          <div class="menu-panel is-active" id="panel-hot" role="tabpanel" aria-labelledby="tab-hot" tabindex="0">
+            <div class="menu-panel-media">
+              <img src="images/hot-beverages.png" alt="Cappuccino in a white cup with heart-shaped latte art" loading="lazy" width="400" height="430">
+            </div>
+            <ul class="menu-list">
+              <li><div class="menu-item"><span class="menu-item-name">Espresso</span><span class="menu-item-dots" aria-hidden="true"></span><span class="menu-item-price">$3.50</span></div><p class="menu-item-desc">Bold, concentrated shot pulled from our house blend.</p></li>
+              <li><div class="menu-item"><span class="menu-item-name">Cappuccino</span><span class="menu-item-dots" aria-hidden="true"></span><span class="menu-item-price">$4.00</span></div><p class="menu-item-desc">Equal parts espresso, steamed milk and silky foam.</p></li>
+              <li><div class="menu-item"><span class="menu-item-name">Caffè Latte</span><span class="menu-item-dots" aria-hidden="true"></span><span class="menu-item-price">$4.50</span></div><p class="menu-item-desc">Smooth espresso with extra steamed milk, light foam.</p></li>
+              <li><div class="menu-item"><span class="menu-item-name">Mocha</span><span class="menu-item-dots" aria-hidden="true"></span><span class="menu-item-price">$4.75</span></div><p class="menu-item-desc">Espresso, steamed milk and rich dark chocolate.</p></li>
+              <li><div class="menu-item"><span class="menu-item-name">Americano</span><span class="menu-item-dots" aria-hidden="true"></span><span class="menu-item-price">$3.25</span></div><p class="menu-item-desc">Espresso diluted with hot water for a lighter cup.</p></li>
+              <li><div class="menu-item"><span class="menu-item-name">Hot Chocolate</span><span class="menu-item-dots" aria-hidden="true"></span><span class="menu-item-price">$4.00</span></div><p class="menu-item-desc">Velvety cocoa topped with whipped cream.</p></li>
+            </ul>
+          </div>
+
+          <div class="menu-panel" id="panel-cold" role="tabpanel" aria-labelledby="tab-cold" tabindex="0" hidden>
+            <div class="menu-panel-media">
+              <img src="images/cold-beverages.png" alt="Iced caramel latte and an iced coffee topped with whipped cream, surrounded by ice cubes" loading="lazy" width="400" height="430">
+            </div>
+            <ul class="menu-list">
+              <li><div class="menu-item"><span class="menu-item-name">Iced Latte</span><span class="menu-item-dots" aria-hidden="true"></span><span class="menu-item-price">$4.75</span></div><p class="menu-item-desc">Chilled espresso and milk over ice.</p></li>
+              <li><div class="menu-item"><span class="menu-item-name">Cold Brew</span><span class="menu-item-dots" aria-hidden="true"></span><span class="menu-item-price">$4.50</span></div><p class="menu-item-desc">Steeped 18 hours for a smooth, low-acid taste.</p></li>
+              <li><div class="menu-item"><span class="menu-item-name">Frappé</span><span class="menu-item-dots" aria-hidden="true"></span><span class="menu-item-price">$5.00</span></div><p class="menu-item-desc">Blended iced coffee topped with whipped cream.</p></li>
+              <li><div class="menu-item"><span class="menu-item-name">Iced Mocha</span><span class="menu-item-dots" aria-hidden="true"></span><span class="menu-item-price">$5.00</span></div><p class="menu-item-desc">Chocolate, espresso and milk, served over ice.</p></li>
+              <li><div class="menu-item"><span class="menu-item-name">Iced Americano</span><span class="menu-item-dots" aria-hidden="true"></span><span class="menu-item-price">$3.75</span></div><p class="menu-item-desc">Crisp, refreshing espresso over cold water and ice.</p></li>
+              <li><div class="menu-item"><span class="menu-item-name">Affogato</span><span class="menu-item-dots" aria-hidden="true"></span><span class="menu-item-price">$5.50</span></div><p class="menu-item-desc">A hot espresso shot poured over vanilla ice cream.</p></li>
+            </ul>
+          </div>
+
+          <div class="menu-panel" id="panel-desserts" role="tabpanel" aria-labelledby="tab-desserts" tabindex="0" hidden>
+            <div class="menu-panel-media">
+              <img src="images/desserts.png" alt="A glass bowl of whipped cream and fresh strawberries" loading="lazy" width="400" height="430">
+            </div>
+            <ul class="menu-list">
+              <li><div class="menu-item"><span class="menu-item-name">Chocolate Cake</span><span class="menu-item-dots" aria-hidden="true"></span><span class="menu-item-price">$5.50</span></div><p class="menu-item-desc">Rich layered cake with dark chocolate ganache.</p></li>
+              <li><div class="menu-item"><span class="menu-item-name">Classic Cheesecake</span><span class="menu-item-dots" aria-hidden="true"></span><span class="menu-item-price">$5.75</span></div><p class="menu-item-desc">Creamy, baked to order on a buttery crust.</p></li>
+              <li><div class="menu-item"><span class="menu-item-name">Tiramisu</span><span class="menu-item-dots" aria-hidden="true"></span><span class="menu-item-price">$6.00</span></div><p class="menu-item-desc">Espresso-soaked layers with mascarpone cream.</p></li>
+              <li><div class="menu-item"><span class="menu-item-name">Butter Croissant</span><span class="menu-item-dots" aria-hidden="true"></span><span class="menu-item-price">$3.50</span></div><p class="menu-item-desc">Flaky, golden and baked fresh every morning.</p></li>
+              <li><div class="menu-item"><span class="menu-item-name">Blueberry Muffin</span><span class="menu-item-dots" aria-hidden="true"></span><span class="menu-item-price">$3.75</span></div><p class="menu-item-desc">Soft crumb loaded with juicy blueberries.</p></li>
+              <li><div class="menu-item"><span class="menu-item-name">Cinnamon Roll</span><span class="menu-item-dots" aria-hidden="true"></span><span class="menu-item-price">$4.00</span></div><p class="menu-item-desc">Warm, gooey and topped with cream-cheese icing.</p></li>
+            </ul>
+          </div>
+
+          <div class="menu-panel" id="panel-mains" role="tabpanel" aria-labelledby="tab-mains" tabindex="0" hidden>
+            <div class="menu-panel-media">
+              <img src="images/burger-frenchfries.png" alt="A loaded cheeseburger with lettuce, tomato and onion, served with crispy french fries" loading="lazy" width="400" height="430">
+            </div>
+            <ul class="menu-list">
+              <li><div class="menu-item"><span class="menu-item-name">Classic Beef Burger</span><span class="menu-item-dots" aria-hidden="true"></span><span class="menu-item-price">$8.50</span></div><p class="menu-item-desc">Beef patty, cheddar, lettuce, tomato and house sauce.</p></li>
+              <li><div class="menu-item"><span class="menu-item-name">Grilled Chicken Burger</span><span class="menu-item-dots" aria-hidden="true"></span><span class="menu-item-price">$8.00</span></div><p class="menu-item-desc">Grilled chicken breast with chipotle mayo.</p></li>
+              <li><div class="menu-item"><span class="menu-item-name">Veggie Burger</span><span class="menu-item-dots" aria-hidden="true"></span><span class="menu-item-price">$7.50</span></div><p class="menu-item-desc">House-made patty with fresh seasonal vegetables.</p></li>
+              <li><div class="menu-item"><span class="menu-item-name">Crispy Fries</span><span class="menu-item-dots" aria-hidden="true"></span><span class="menu-item-price">$3.50</span></div><p class="menu-item-desc">Golden and crisp, lightly salted.</p></li>
+              <li><div class="menu-item"><span class="menu-item-name">Loaded Fries</span><span class="menu-item-dots" aria-hidden="true"></span><span class="menu-item-price">$5.50</span></div><p class="menu-item-desc">Topped with cheese sauce, bacon bits and scallions.</p></li>
+              <li><div class="menu-item"><span class="menu-item-name">Onion Rings</span><span class="menu-item-dots" aria-hidden="true"></span><span class="menu-item-price">$4.00</span></div><p class="menu-item-desc">Beer-battered and fried to a crunch.</p></li>
+            </ul>
+          </div>
+
+          <div class="menu-panel" id="panel-refresh" role="tabpanel" aria-labelledby="tab-refresh" tabindex="0" hidden>
+            <div class="menu-panel-media">
+              <img src="images/refreshment.png" alt="A splashing glass of iced strawberry lemonade garnished with fresh mint" loading="lazy" width="400" height="430">
+            </div>
+            <ul class="menu-list">
+              <li><div class="menu-item"><span class="menu-item-name">Classic Lemonade</span><span class="menu-item-dots" aria-hidden="true"></span><span class="menu-item-price">$3.50</span></div><p class="menu-item-desc">Fresh-squeezed and lightly sweetened.</p></li>
+              <li><div class="menu-item"><span class="menu-item-name">Iced Tea</span><span class="menu-item-dots" aria-hidden="true"></span><span class="menu-item-price">$3.25</span></div><p class="menu-item-desc">Brewed fresh daily, unsweetened or sweet.</p></li>
+              <li><div class="menu-item"><span class="menu-item-name">Fresh Orange Juice</span><span class="menu-item-dots" aria-hidden="true"></span><span class="menu-item-price">$4.00</span></div><p class="menu-item-desc">Squeezed to order, nothing added.</p></li>
+              <li><div class="menu-item"><span class="menu-item-name">Mint Mojito Mocktail</span><span class="menu-item-dots" aria-hidden="true"></span><span class="menu-item-price">$4.50</span></div><p class="menu-item-desc">Lime, fresh mint and soda, no alcohol.</p></li>
+              <li><div class="menu-item"><span class="menu-item-name">Berry Smoothie</span><span class="menu-item-dots" aria-hidden="true"></span><span class="menu-item-price">$5.00</span></div><p class="menu-item-desc">Blended mixed berries, yogurt and honey.</p></li>
+              <li><div class="menu-item"><span class="menu-item-name">Sparkling Water</span><span class="menu-item-dots" aria-hidden="true"></span><span class="menu-item-price">$2.50</span></div><p class="menu-item-desc">Chilled, with a twist of citrus.</p></li>
+            </ul>
+          </div>
+
+          <div class="menu-panel" id="panel-combo" role="tabpanel" aria-labelledby="tab-combo" tabindex="0" hidden>
+            <div class="menu-panel-media">
+              <img src="images/special-combo.png" alt="A spread of burgers, a hot dog, fries and a fizzy drink arranged together" loading="lazy" width="400" height="430">
+            </div>
+            <ul class="menu-list">
+              <li><div class="menu-item"><span class="menu-item-name">Breakfast Combo</span><span class="menu-item-dots" aria-hidden="true"></span><span class="menu-item-price">$9.50</span></div><p class="menu-item-desc">Coffee, croissant and fresh fruit cup.</p></li>
+              <li><div class="menu-item"><span class="menu-item-name">Coffee &amp; Pastry Duo</span><span class="menu-item-dots" aria-hidden="true"></span><span class="menu-item-price">$6.50</span></div><p class="menu-item-desc">Any hot coffee with a pastry of your choice.</p></li>
+              <li><div class="menu-item"><span class="menu-item-name">Lunch Special</span><span class="menu-item-dots" aria-hidden="true"></span><span class="menu-item-price">$11.00</span></div><p class="menu-item-desc">Burger, fries and a refreshment of your choice.</p></li>
+              <li><div class="menu-item"><span class="menu-item-name">Movie Night Combo</span><span class="menu-item-dots" aria-hidden="true"></span><span class="menu-item-price">$8.75</span></div><p class="menu-item-desc">Loaded fries, two drinks and a shared dessert.</p></li>
+              <li><div class="menu-item"><span class="menu-item-name">Study Buddy Combo</span><span class="menu-item-dots" aria-hidden="true"></span><span class="menu-item-price">$7.25</span></div><p class="menu-item-desc">Any coffee, refill included, plus a muffin.</p></li>
+              <li><div class="menu-item"><span class="menu-item-name">Family Sharing Box</span><span class="menu-item-dots" aria-hidden="true"></span><span class="menu-item-price">$18.00</span></div><p class="menu-item-desc">Two mains, two sides and four drinks to share.</p></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section id="testimonials" class="testimonials">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Testimonials</p>
+          <h2>Loved By Our Regulars</h2>
+        </div>
+
+        <div class="testimonial-carousel reveal" role="group" aria-roledescription="carousel" aria-label="Customer testimonials">
+          <div class="testimonial-track" id="testimonialTrack">
+            <figure class="testimonial-slide is-active" role="group" aria-roledescription="slide" aria-label="1 of 5">
+              <svg class="quote-mark" width="36" height="28" viewBox="0 0 36 28" fill="currentColor" aria-hidden="true"><path d="M0 28V16.8C0 7.2 5.4 1.2 14.4 0l1.2 4.8C9.6 6 6.6 9.6 6.6 14.4H14.4V28H0ZM20.4 28V16.8c0-9.6 5.4-15.6 14.4-16.8l1.2 4.8c-6 1.2-9 4.8-9 9.6h7.8V28H20.4Z"/></svg>
+              <blockquote><p>"The best latte art in town — and the flavor matches the looks. This place feels like a second living room."</p></blockquote>
+              <figcaption>
+                <img src="images/user-1.jpg" alt="Portrait of Sarah Mitchell" loading="lazy" width="56" height="56">
+                <div><span class="testimonial-name">Sarah Mitchell</span><span class="testimonial-role">Regular Customer</span></div>
+              </figcaption>
+            </figure>
+            <figure class="testimonial-slide" role="group" aria-roledescription="slide" aria-label="2 of 5" hidden>
+              <svg class="quote-mark" width="36" height="28" viewBox="0 0 36 28" fill="currentColor" aria-hidden="true"><path d="M0 28V16.8C0 7.2 5.4 1.2 14.4 0l1.2 4.8C9.6 6 6.6 9.6 6.6 14.4H14.4V28H0ZM20.4 28V16.8c0-9.6 5.4-15.6 14.4-16.8l1.2 4.8c-6 1.2-9 4.8-9 9.6h7.8V28H20.4Z"/></svg>
+              <blockquote><p>"I review cafés for a living, and Coffee House is the rare spot that nails both the coffee and the atmosphere."</p></blockquote>
+              <figcaption>
+                <img src="images/user-2.jpg" alt="Portrait of James Carter" loading="lazy" width="56" height="56">
+                <div><span class="testimonial-name">James Carter</span><span class="testimonial-role">Food Blogger</span></div>
+              </figcaption>
+            </figure>
+            <figure class="testimonial-slide" role="group" aria-roledescription="slide" aria-label="3 of 5" hidden>
+              <svg class="quote-mark" width="36" height="28" viewBox="0 0 36 28" fill="currentColor" aria-hidden="true"><path d="M0 28V16.8C0 7.2 5.4 1.2 14.4 0l1.2 4.8C9.6 6 6.6 9.6 6.6 14.4H14.4V28H0ZM20.4 28V16.8c0-9.6 5.4-15.6 14.4-16.8l1.2 4.8c-6 1.2-9 4.8-9 9.6h7.8V28H20.4Z"/></svg>
+              <blockquote><p>"Quiet mornings, great light, and an espresso that actually wakes me up. My studio away from the studio."</p></blockquote>
+              <figcaption>
+                <img src="images/user-3.jpg" alt="Portrait of Amara Okafor" loading="lazy" width="56" height="56">
+                <div><span class="testimonial-name">Amara Okafor</span><span class="testimonial-role">Local Artist</span></div>
+              </figcaption>
+            </figure>
+            <figure class="testimonial-slide" role="group" aria-roledescription="slide" aria-label="4 of 5" hidden>
+              <svg class="quote-mark" width="36" height="28" viewBox="0 0 36 28" fill="currentColor" aria-hidden="true"><path d="M0 28V16.8C0 7.2 5.4 1.2 14.4 0l1.2 4.8C9.6 6 6.6 9.6 6.6 14.4H14.4V28H0ZM20.4 28V16.8c0-9.6 5.4-15.6 14.4-16.8l1.2 4.8c-6 1.2-9 4.8-9 9.6h7.8V28H20.4Z"/></svg>
+              <blockquote><p>"Reliable wifi, plenty of outlets, and nobody rushes you out. It's become my unofficial office three days a week."</p></blockquote>
+              <figcaption>
+                <img src="images/user-4.jpg" alt="Portrait of Daniel Reyes" loading="lazy" width="56" height="56">
+                <div><span class="testimonial-name">Daniel Reyes</span><span class="testimonial-role">Remote Worker</span></div>
+              </figcaption>
+            </figure>
+            <figure class="testimonial-slide" role="group" aria-roledescription="slide" aria-label="5 of 5" hidden>
+              <svg class="quote-mark" width="36" height="28" viewBox="0 0 36 28" fill="currentColor" aria-hidden="true"><path d="M0 28V16.8C0 7.2 5.4 1.2 14.4 0l1.2 4.8C9.6 6 6.6 9.6 6.6 14.4H14.4V28H0ZM20.4 28V16.8c0-9.6 5.4-15.6 14.4-16.8l1.2 4.8c-6 1.2-9 4.8-9 9.6h7.8V28H20.4Z"/></svg>
+              <blockquote><p>"Affordable, delicious, and the staff remember my order. Between classes, this is where I recharge."</p></blockquote>
+              <figcaption>
+                <img src="images/user-5.jpg" alt="Portrait of Priya Nair" loading="lazy" width="56" height="56">
+                <div><span class="testimonial-name">Priya Nair</span><span class="testimonial-role">Student</span></div>
+              </figcaption>
+            </figure>
+          </div>
+
+          <div class="testimonial-controls">
+            <button type="button" class="carousel-btn" id="testimonialPrev" aria-label="Previous testimonial">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><path d="M15 6l-6 6 6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <div class="testimonial-dots" id="testimonialDots" role="tablist" aria-label="Choose testimonial"></div>
+            <button type="button" class="carousel-btn" id="testimonialNext" aria-label="Next testimonial">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><path d="M9 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <button type="button" class="carousel-btn carousel-btn-pause" id="testimonialPause" aria-label="Pause automatic rotation" aria-pressed="false">
+              <svg class="icon-pause" width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><path d="M8 5v14M16 5v14" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+              <svg class="icon-play" width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false" hidden><path d="M7 5l12 7-12 7V5Z" fill="currentColor"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section id="gallery" class="gallery">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Gallery</p>
+          <h2>A Peek Inside Coffee House</h2>
+        </div>
+        <div class="gallery-grid reveal">
+          <button type="button" class="gallery-item" data-full="images/gallery-1.jpg" data-caption="A steaming cup of black coffee resting on a bed of roasted coffee beans">
+            <img src="images/gallery-1.jpg" alt="A steaming cup of black coffee resting on a bed of roasted coffee beans" loading="lazy" width="600" height="400">
+            <span class="gallery-zoom" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2"/><path d="M21 21l-4.3-4.3" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            </span>
+          </button>
+          <button type="button" class="gallery-item" data-full="images/gallery-2.jpg" data-caption="A hearty breakfast plate with fried eggs, sausages, grilled vegetables and greens">
+            <img src="images/gallery-2.jpg" alt="A hearty breakfast plate with fried eggs, sausages, grilled vegetables and greens" loading="lazy" width="600" height="400">
+            <span class="gallery-zoom" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2"/><path d="M21 21l-4.3-4.3" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            </span>
+          </button>
+          <button type="button" class="gallery-item" data-full="images/gallery-3.jpg" data-caption="Three fruit smoothies in tall glasses with fresh strawberries and peaches">
+            <img src="images/gallery-3.jpg" alt="Three fruit smoothies in tall glasses with fresh strawberries and peaches" loading="lazy" width="600" height="400">
+            <span class="gallery-zoom" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2"/><path d="M21 21l-4.3-4.3" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            </span>
+          </button>
+          <button type="button" class="gallery-item" data-full="images/gallery-4.jpg" data-caption="A breakfast tray with coffee, heart-shaped toast, a fried egg, cherry tomatoes and carrots">
+            <img src="images/gallery-4.jpg" alt="A breakfast tray with coffee, heart-shaped toast, a fried egg, cherry tomatoes and carrots" loading="lazy" width="600" height="400">
+            <span class="gallery-zoom" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2"/><path d="M21 21l-4.3-4.3" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            </span>
+          </button>
+          <button type="button" class="gallery-item" data-full="images/gallery-5.jpg" data-caption="A plate of folded stuffed flatbreads served with dips and sides">
+            <img src="images/gallery-5.jpg" alt="A plate of folded stuffed flatbreads served with dips and sides" loading="lazy" width="600" height="400">
+            <span class="gallery-zoom" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2"/><path d="M21 21l-4.3-4.3" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            </span>
+          </button>
+          <button type="button" class="gallery-item" data-full="images/gallery-6.jpg" data-caption="A warm croissant drizzled with honey beside a cup of black coffee and a jar of jam">
+            <img src="images/gallery-6.jpg" alt="A warm croissant drizzled with honey beside a cup of black coffee and a jar of jam" loading="lazy" width="600" height="400">
+            <span class="gallery-zoom" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2"/><path d="M21 21l-4.3-4.3" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            </span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="contact">
+      <div class="container contact-grid">
+        <div class="contact-info reveal">
+          <p class="eyebrow">Contact</p>
+          <h2>Come Say Hello</h2>
+          <p class="section-sub">Drop by, call ahead, or send us a message — we'd love to see you.</p>
+
+          <ul class="contact-list">
+            <li>
+              <span class="contact-icon" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><path d="M12 22s7-7.2 7-12a7 7 0 1 0-14 0c0 4.8 7 12 7 12Z" stroke="currentColor" stroke-width="1.7"/><circle cx="12" cy="10" r="2.5" stroke="currentColor" stroke-width="1.7"/></svg></span>
+              <div><span class="contact-label">Address</span><span>24 Harbor Lane, Riverside District</span></div>
+            </li>
+            <li>
+              <span class="contact-icon" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><path d="M4 5c0 8.3 6.7 15 15 15l2-4-5-2-2 2a12 12 0 0 1-6-6l2-2-2-5-4 2Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg></span>
+              <div><span class="contact-label">Phone</span><a href="tel:+15551234567">+1 (555) 123-4567</a></div>
+            </li>
+            <li>
+              <span class="contact-icon" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2" stroke="currentColor" stroke-width="1.6"/><path d="m4 7 8 6 8-6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+              <div><span class="contact-label">Email</span><a href="mailto:hello@coffeehouse.example">hello@coffeehouse.example</a></div>
+            </li>
+            <li>
+              <span class="contact-icon" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.6"/><path d="M12 7v5l3.5 2" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+              <div><span class="contact-label">Hours</span><span>Mon–Fri 7am–8pm · Sat–Sun 8am–9pm</span></div>
+            </li>
+          </ul>
+
+          <ul class="social-list" aria-label="Follow us on social media">
+            <li><a href="#" aria-label="Coffee House on Instagram"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.6"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor"/></svg></a></li>
+            <li><a href="#" aria-label="Coffee House on Facebook"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><path d="M14 9h2.5V6H14c-1.9 0-3.5 1.6-3.5 3.5V11H8v3h2.5v7H14v-7h2.3l.7-3h-3v-1.5c0-.6.4-1.5 1-1.5Z" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/></svg></a></li>
+            <li><a href="#" aria-label="Coffee House on X (Twitter)"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><path d="M4 4l16 16M20 4 4 20" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></a></li>
+          </ul>
+        </div>
+
+        <form class="contact-form reveal" id="contactForm" novalidate>
+          <div class="form-error-summary" id="formErrorSummary" role="alert" tabindex="-1" hidden>
+            <h3 id="formErrorTitle">There's a problem with your message</h3>
+            <ul id="formErrorList"></ul>
+          </div>
+
+          <div class="form-row">
+            <div class="form-field">
+              <label for="nameField">Full Name</label>
+              <input type="text" id="nameField" name="name" autocomplete="name" required>
+              <span class="field-error" id="nameFieldError"></span>
+            </div>
+            <div class="form-field">
+              <label for="emailField">Email Address</label>
+              <input type="email" id="emailField" name="email" autocomplete="email" inputmode="email" required>
+              <span class="field-error" id="emailFieldError"></span>
+            </div>
+          </div>
+          <div class="form-field">
+            <label for="subjectField">Subject</label>
+            <input type="text" id="subjectField" name="subject" autocomplete="off" required>
+            <span class="field-error" id="subjectFieldError"></span>
+          </div>
+          <div class="form-field">
+            <label for="messageField">Message</label>
+            <textarea id="messageField" name="message" rows="5" required></textarea>
+            <span class="field-error" id="messageFieldError"></span>
+          </div>
+          <button type="submit" class="btn btn-primary form-submit">
+            <span class="btn-label">Send Message</span>
+          </button>
+          <p class="form-success" id="formSuccess" role="status" hidden>Thanks! Your message has been sent — we'll get back to you soon.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#home" class="navlogo">
+          <svg class="logo-icon" width="26" height="26" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false">
+            <path d="M3 9h14v5a5 5 0 0 1-5 5H8a5 5 0 0 1-5-5V9Z" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M17 10h1.5a2.5 2.5 0 0 1 0 5H17" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <span class="logo-text">Coffee<span class="logo-accent">House</span></span>
+        </a>
+        <p>Warm cups, warm hearts. Your neighborhood coffee house since 2012.</p>
+      </div>
+      <nav class="footer-nav" aria-label="Footer">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#menu">Menu</a>
+        <a href="#testimonials">Testimonials</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <ul class="social-list footer-social" aria-label="Follow us on social media">
+        <li><a href="#" aria-label="Coffee House on Instagram"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.6"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor"/></svg></a></li>
+        <li><a href="#" aria-label="Coffee House on Facebook"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><path d="M14 9h2.5V6H14c-1.9 0-3.5 1.6-3.5 3.5V11H8v3h2.5v7H14v-7h2.3l.7-3h-3v-1.5c0-.6.4-1.5 1-1.5Z" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/></svg></a></li>
+        <li><a href="#" aria-label="Coffee House on X (Twitter)"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><path d="M4 4l16 16M20 4 4 20" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></a></li>
+      </ul>
+    </div>
+    <div class="footer-bottom container">
+      <p>&copy; <span id="year"></span> Coffee House. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <button type="button" class="back-to-top" id="backToTop" aria-label="Back to top">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><path d="M12 19V5M5 12l7-7 7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </button>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image preview" hidden>
+    <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Close image preview">
+      <svg width="26" height="26" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+    <button type="button" class="lightbox-nav lightbox-prev" id="lightboxPrev" aria-label="Previous image">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><path d="M15 6l-6 6 6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </button>
+    <figure>
+      <img src="" alt="" id="lightboxImage">
+      <figcaption id="lightboxCaption"></figcaption>
+    </figure>
+    <button type="button" class="lightbox-nav lightbox-next" id="lightboxNext" aria-label="Next image">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><path d="M9 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </button>
+  </div>
+
+  <script src="file.js"></script>
+</body>
+</html>
